@@ -1,0 +1,41 @@
+*{
+    margin:0px;
+    padding:0px;
+    color:rgb(2, 2, 17);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+body{
+    background-color: #fffef9;
+}
+h1{
+    text-align:center;
+}
+div{
+    display:flex;
+    justify-content: center;
+}
+table{
+    border-collapse:collapse;
+}
+table td{
+    height:51px;
+    width:51px;
+    border: 1px solid black;
+}
+.grouping{
+    height:27px;
+    width:54px;
+    background-color: #eeeeee;
+    border:none;
+    text-align: center;
+}
+.rowing{
+    height:54px;
+    width:27px;
+    background-color: #eeeeee;
+    border:none;
+    text-align: center;
+}
+.emptytd{
+    border: none;
+}
