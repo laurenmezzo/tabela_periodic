@@ -22,6 +22,22 @@ table td{
     width:51px;
     border: 1px solid black;
 }
+td span{
+    float:left;
+    font-size:8px;
+}
+td h3{
+    text-align: right;
+    font-size: 13px;
+}
+td h2{
+    font-size: 20px;
+    text-align: center;
+}
+td p{
+    font-size: 10px;
+    text-align: center;
+}
 .grouping{
     height:27px;
     width:54px;
