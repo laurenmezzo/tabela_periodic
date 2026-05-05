@@ -2852,3 +2852,4 @@ colecaoElementos.forEach(e => {
     else e.corGrupo = '#CCCCCC'; // cor padrão para grupos desconhecidos
   }
 });
+
