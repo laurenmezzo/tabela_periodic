@@ -59,8 +59,73 @@ td p{
     text-align: center;
 }
 #modalTotal{
-    display:none;
-    height:fit-content;
+    display: none;
+    position:fixed;
+    height:100%;
     width:100%;
-    background-color: rgba(0,0,0,0.5)
+    background-color: rgba(0,0,0,0.5);
+    z-index:1;
+    overflow: auto;
+}
+#modalContent{
+    background-color: #fffef9;
+    height:auto;
+    width:66%;
+    border-radius: 10px;
+    margin: 30px 0px 0px 17%;
+    float:left;
+    display:block;
+}
+#modalContent button{
+    float: right;
+    background-color: #ff7373;
+    border: 1px solid #020211;
+    border-radius:3px;
+    font-weight: bold;
+    font-size:20px;
+    height:25px;
+    width:25px;
+}
+#modalContent button:hover{
+    background-color: #ff0000;
+}
+#modalContent p{
+    float: left;
+}
+#modalElement{
+    height:100px;
+    width:100px;
+    margin-top:15px;
+    margin-left:15px;
+    border-radius: 5px;
+    display: block;
+}
+#modalElement span{
+    float:left;
+    font-size:14px;
+}
+#modalElement h3{
+    text-align: right;
+    font-size: 19px;
+}
+#modalElement h2{
+    font-size: 35px;
+    text-align: center;
+}
+#modalElement h4{
+    font-size: 15px;
+    text-align: center;
+    font-weight:normal;
+}
+#aditInfo{
+    display:block;
+    margin-left:15px;
+    float:left;
+}
+#aditInfo p{
+    font-size: 20px;
+    text-align: left;
+    font-weight:normal;
+    float:left;
+    margin: 10px 0px;
 }
